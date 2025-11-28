@@ -1,0 +1,5 @@
+{
+  "name": "Font Preview Generator",
+  "description": "A browser-based tool to batch generate preview images for TTF/OTF font files with randomized text layouts, mimicking specific design constraints.",
+  "requestFramePermissions": []
+}
